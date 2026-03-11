@@ -1,0 +1,19 @@
+"UnlitGeneric"
+{
+// File Created by Wall Worm Pro ( https://dev.wallworm.com )
+
+// BEGIN Textures
+	$basetexture "myproject/warden/keycard/keycard_level3"
+	
+	$alphatest "1"
+//	$allowalphatocoverage "0.5"
+	$alphatestreference "0.08"
+	
+//	$translucent "1"
+	$nocull "1"
+	$model "1"
+// END Textures
+
+
+
+}

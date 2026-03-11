@@ -1,0 +1,7 @@
+"VertexlitGeneric"
+{
+    "$basetexture" "models/veeds/scp1762/base"
+    "$bumpmap"    "models/veeds/scp1762/base_n"
+    $surfaceprop "metal"
+
+}

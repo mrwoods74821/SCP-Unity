@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "myproject/warden/keycard/icon_lvl2"
+	"$translucent" 1
+}

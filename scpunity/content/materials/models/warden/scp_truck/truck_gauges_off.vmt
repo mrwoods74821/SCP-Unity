@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	$basetexture "models/warden/scp_truck/monitor_off"
+	$surfaceprop "metal"
+	
+	$translucent "1"
+//	$alphatest "1"
+}

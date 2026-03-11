@@ -1,0 +1,11 @@
+"VertexLitGeneric"
+{
+	$basetexture "models/warden/scp_truck/truck_suspension"
+//	$bumpmap "models/warden/scp_truck/truck_suspension_n"
+	$surfaceprop "metal"
+
+	$phong  		"1"
+	$phongexponent  	"35"
+	$phongboost  "0.25"
+	$phongfresnelranges  "[1 3 6]"
+}

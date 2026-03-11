@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$basetexture" "overlays/scpvignette"
+	"$translucent"  "1"
+	"$vertexalpha" "1"
+}

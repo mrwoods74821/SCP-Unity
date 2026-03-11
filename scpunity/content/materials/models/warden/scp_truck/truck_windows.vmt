@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	$basetexture "models/warden/scp_truck/truck_details"
+	$surfaceprop "metal"
+	
+	$translucent "1"
+}

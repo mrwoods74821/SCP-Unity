@@ -1,0 +1,13 @@
+"VertexLitGeneric"
+{
+	$basetexture "myproject/warden/keycard/keycard_level1"
+	$bumpmap "myproject/warden/keycard/keycard_n"
+	
+	"$envmap" "env_cubemap"	
+	"$normalmapalphaenvmapmask" "1"
+
+	$phong  		"1"
+	$phongexponent  	"35"
+	$phongboost  "0.25"
+	$phongfresnelranges  "[1 3 6]"
+}

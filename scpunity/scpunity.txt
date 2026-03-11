@@ -1,0 +1,6 @@
+"scpunity"
+{
+  "title" "SCP Unity"
+  "type" "gamemode"
+  "menusystem" "1"
+}

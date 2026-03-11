@@ -1,0 +1,8 @@
+"UnLitGeneric"
+{
+	$basetexture "models/warden/scp_truck/truck_gauges"
+	$surfaceprop "metal"
+	
+	$translucent "1"
+//	$alphatest "1"
+}

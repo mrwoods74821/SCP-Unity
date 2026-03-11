@@ -1,0 +1,33 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/1000shells/scpunity/ClassD/ClassD_body"
+	"$bumpmap" "models/1000shells/scpunity/ClassD/ClassD_body_n"
+	"$phongexponenttexture" "models/1000shells/scpunity/ClassD/ClassD_body_s"
+
+    	"$phong" "1" 
+	"$phongexponent" "6"
+	"$phongboost" "0.2"
+	"$phongfresnelranges" "[.20 .1 .1 ]" 
+
+	$detail "models\1000shells\scp\detail\fabricdetail"
+	$detailscale 35
+	$detailblendfactor 1.7
+	$detailblendmode 0
+
+	$nocull 0
+	$normalmapalphaenvmapmask 1 	
+				
+	"$envmaptint" "[0.04 0.04 0.04]"				
+
+	"$phong" "1"						
+	"$phongboost"	"1" 		
+			
+	$lightwarptexture "models\1000shells\scp/shared/lightwarp_soft"
+	
+	"$phongfresnelranges"	"[0.03 0.75 5.75]"		
+	"$phongtint" 			"[1 1 1.1]"			
+
+	"$rimlight" "1"
+	"$rimmask" "1"
+	"$rimlightboost" ".25"
+}

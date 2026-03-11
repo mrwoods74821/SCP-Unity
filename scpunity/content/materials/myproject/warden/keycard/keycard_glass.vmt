@@ -1,0 +1,13 @@
+"VertexLitGeneric"
+{
+// File Created by Wall Worm Pro ( https://dev.wallworm.com )
+
+// BEGIN Textures
+	$basetexture "myproject/warden/keycard/keycard_level1"
+	
+	$translucent "1"
+// END Textures
+
+
+
+}

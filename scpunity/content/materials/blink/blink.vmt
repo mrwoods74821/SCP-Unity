@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "blink/blink"
+	"$translucent"  "1"
+}

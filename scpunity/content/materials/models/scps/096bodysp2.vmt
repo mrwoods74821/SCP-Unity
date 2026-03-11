@@ -1,0 +1,10 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/scps/096bodysp2"
+	"$phong" "1"
+	"$bumpmap" "models/scps/096bodyn"
+	"$phongexponent" "5"
+	"$phongboost" "1.0"
+	"$phongfresnelranges" "[0 0.5 1]"
+	"$normalmapalphaenvmapmask" "1"
+}

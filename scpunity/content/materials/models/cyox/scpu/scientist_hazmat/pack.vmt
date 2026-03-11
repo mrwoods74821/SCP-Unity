@@ -1,0 +1,16 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models/cyox/scpu/scientist_hazmat/Pack_d"
+	"$bumpmap" "models/cyox/scpu/scientist_hazmat/Pack_n"
+
+$nocull 1
+$model 1	
+"$blendTintByBaseAlpha"	"1"
+"$PhongDisableHalfLambert" "1"
+
+ 
+
+}
+
+
+
